@@ -97,7 +97,7 @@
 <canvas id="galaxy"></canvas>
 
 <audio id="musica" loop>
-  <source src="https://github.com/codeninja543/codeninja5433/raw/refs/heads/main/Umberto%20Tozzi%20-%20Te%20Amo%20(Letra).mp3" type="audio/mpeg">
+  <source src="reina-pepiada.mp3" type="audio/mpeg">
 </audio>
 
 
@@ -111,7 +111,7 @@ document.getElementById('btn-entrar').addEventListener('click',()=>{
   document.getElementById('top-text').style.display='block';
   const isMobile=/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent);
   if(isMobile)document.getElementById('hint').style.display='block';
-  const a=document.getElementById('musica');a.currentTime=16;a.play().catch(()=>{});
+  const a=document.getElementById('musica');a.currentTime=0;a.play().catch(()=>{});
 });
 </script>
 
